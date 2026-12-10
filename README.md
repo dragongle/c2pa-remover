@@ -6,6 +6,10 @@ Inspect, read and remove C2PA provenance metadata from images and videos locally
 
 Clean, private, and local-first: inspect provenance signals, understand what is inside a file, and export a cleaned copy without uploading the original.
 
+## Related tool
+
+For pixel-level watermark removal and additional browser-based processing, visit [SynthID Remover](http://synthidremover.me/).
+
 ## What it does
 
 - Detects C2PA/JUMBF signals in PNG, JPEG, WebP, MP4 and MOV files.
