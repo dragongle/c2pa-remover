@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "C2PA Remover — Inspect & Clean Metadata",
+  "short_name": "C2PA Remover",
+  "version": "0.1.0",
+  "description": "Inspect, read and remove C2PA provenance metadata from images and videos locally. Your files never leave your device.",
+  "minimum_chrome_version": "110",
+  "action": {
+    "default_title": "Open C2PA Remover",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icon-16.png",
+    "32": "icon-32.png",
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  }
+}
