@@ -2,6 +2,10 @@
 
 Inspect, read and remove C2PA provenance metadata from images and videos locally in your browser.
 
+![C2PA Remover extension preview](docs/preview.svg)
+
+Clean, private, and local-first: inspect provenance signals, understand what is inside a file, and export a cleaned copy without uploading the original.
+
 ## What it does
 
 - Detects C2PA/JUMBF signals in PNG, JPEG, WebP, MP4 and MOV files.

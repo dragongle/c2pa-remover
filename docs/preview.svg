@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1180" viewBox="0 0 420 590" role="img" aria-labelledby="title desc">
+  <title id="title">C2PA Remover extension preview</title>
+  <desc id="desc">A bright local-first interface for inspecting and cleaning C2PA metadata.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdfd"/>
+      <stop offset="1" stop-color="#f1f6f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="590" rx="18" fill="url(#bg)"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <rect x="21" y="23" width="33" height="32" rx="10" fill="#f6fafb" stroke="#b8c7cc"/>
+    <text x="37.5" y="45" text-anchor="middle" font-size="16" font-weight="800" fill="#6b9428">C</text>
+    <text x="65" y="39" font-size="13" font-weight="800" fill="#16242b">C2PA Remover</text>
+    <text x="65" y="53" font-size="11" fill="#77878e">Private by default</text>
+    <rect x="334" y="25" width="29" height="29" rx="9" fill="#f6fafb" stroke="#c8d5d9"/>
+    <text x="348.5" y="45" text-anchor="middle" font-size="16" fill="#6d7d84">☾</text>
+    <text x="381" y="46" text-anchor="middle" font-size="22" fill="#c8d2d5">×</text>
+    <circle cx="25" cy="94" r="4" fill="#83ad39"/>
+    <circle cx="25" cy="94" r="8" fill="#83ad3922"/>
+    <text x="39" y="98" font-size="10" font-weight="700" letter-spacing="1.3" fill="#718188">LOCAL FILE UTILITY</text>
+    <text x="21" y="135" font-size="29" font-weight="800" letter-spacing="-1.5" fill="#101c22">Inspect. Read. Clean.</text>
+    <text x="21" y="160" font-size="12" fill="#687980">Remove C2PA provenance metadata from images and</text>
+    <text x="21" y="177" font-size="12" fill="#687980">videos without uploading a byte.</text>
+    <rect x="21" y="206" width="376" height="158" rx="16" fill="#ffffff99" stroke="#bdccd1" stroke-dasharray="5 4"/>
+    <rect x="194" y="214" width="32" height="32" rx="10" fill="#fff" stroke="#bdccd1"/>
+    <text x="210" y="237" text-anchor="middle" font-size="21" fill="#6b9428">＋</text>
+    <text x="210" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#19272d">Drop files here</text>
+    <text x="210" y="313" text-anchor="middle" font-size="11" fill="#77878e">or choose from your device</text>
+    <text x="210" y="353" text-anchor="middle" font-size="9" letter-spacing="1" fill="#78878d">PNG · JPEG · WEBP · MP4 · MOV</text>
+    <text x="24" y="398" font-size="10" font-weight="700" letter-spacing="1" fill="#6b9428">01</text>
+    <text x="46" y="398" font-size="10" letter-spacing="1" fill="#718188">DETECT</text>
+    <text x="187" y="398" font-size="10" font-weight="700" letter-spacing="1" fill="#6b9428">02</text>
+    <text x="209" y="398" font-size="10" letter-spacing="1" fill="#718188">READ</text>
+    <text x="340" y="398" font-size="10" font-weight="700" letter-spacing="1" fill="#6b9428">03</text>
+    <text x="362" y="398" font-size="10" letter-spacing="1" fill="#718188">CLEAN</text>
+    <line x1="21" y1="427" x2="397" y2="427" stroke="#d5e0e3"/>
+    <text x="21" y="452" font-size="9" fill="#718188">Your files stay on this device.</text>
+    <text x="397" y="452" text-anchor="end" font-size="9" fill="#718188">Local-only processing</text>
+  </g>
+</svg>
